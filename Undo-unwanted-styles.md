@@ -4,8 +4,7 @@ Some styles are associated with a certain feature. Disabling the feature would p
 
 Examples:
 
-- Label next to the repository name in the header: `hide-repo-badges`
-- Commits, forks and new followers on dashboard: `hide-noisy-newsfeed-events`
+- Commits, forks and new followers on dashboard: [`hide-noisy-newsfeed-events`](https://github.com/refined-github/refined-github/blob/main/source/features/hide-noisy-newsfeed-events.tsx)
 
 ## Decorative styles
 
