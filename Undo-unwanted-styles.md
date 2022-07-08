@@ -1,14 +1,12 @@
 ## Feature styles
 
-Some styles are associated with a certain feature. Disabling the feature would prevent the styles from applying.
+Styles imported in individual features are associated. Disabling a feature would prevent its styles from applying.
 
-Examples:
+Example: to restore commits, forks and new followers on dashboard, disable [`hide-noisy-newsfeed-events`](https://github.com/refined-github/refined-github/blob/main/source/features/hide-noisy-newsfeed-events.tsx).
 
-- Commits, forks and new followers on dashboard: [`hide-noisy-newsfeed-events`](https://github.com/refined-github/refined-github/blob/main/source/features/hide-noisy-newsfeed-events.tsx)
+## Global styles
 
-## Decorative styles
-
-CSS files imported in [`refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts) are purely decorative and thus cannot be disabled directly. Use the **Custom CSS** field in extension options page to undo them.
+Styles imported in [`refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts) are applied global and thus cannot be disabled directly. Use the **Custom CSS** field in extension options page to undo them.
 
 Here is a list of reverts that might be useful:
 
@@ -30,3 +28,7 @@ Here is a list of reverts that might be useful:
 ```
 
 </details>
+
+## CSS features
+
+Some global styles appear as a standalone feature and can be toggled without writing custom CSS. They can be find via the [`addCssFeature`](https://github.com/refined-github/refined-github/search?q=addCssFeature) keyword.
