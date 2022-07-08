@@ -31,4 +31,4 @@ Here is a list of reverts that might be useful:
 
 ## CSS features
 
-Some global styles appear as a standalone feature and can be toggled without writing custom CSS. They can be find via the [`addCssFeature`](https://github.com/refined-github/refined-github/search?q=addCssFeature) keyword.
+Some global styles appear as standalone features and can be toggled without writing custom CSS. They can be find via the [`addCssFeature`](https://github.com/refined-github/refined-github/search?q=addCssFeature) keyword.
