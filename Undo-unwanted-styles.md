@@ -4,7 +4,6 @@ Some styles are associated with a certain feature. Disabling the feature would p
 
 Examples:
 
-- Dimmed issue/pull request title: `dim-visited-conversations`
 - Label next to the repository name in the header: `hide-repo-badges`
 - Commits, forks and new followers on dashboard: `hide-noisy-newsfeed-events`
 
