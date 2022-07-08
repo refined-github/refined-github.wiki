@@ -8,7 +8,7 @@ Examples:
 
 ## Decorative styles
 
-[Some styles](https://github.com/refined-github/refined-github/blob/37dc0c1f6c9ff7acc08781d48abbcceb52fb06b9/source/refined-github.ts#L3-L24) are purely decorative and thus cannot be disabled directly. Use the **Custom CSS** field in extension options page to undo them.
+CSS files imported in [`refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts) are purely decorative and thus cannot be disabled directly. Use the **Custom CSS** field in extension options page to undo them.
 
 Here is a list of reverts that might be useful:
 
