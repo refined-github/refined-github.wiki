@@ -1,4 +1,4 @@
-Refined GitHub includes a few meta features, prefixed with `rgh-`. They can't be disabled as they only run on this repository or are deemed innocuous easter eggs. Specifically, there are two features that stand out:
+Refined GitHub includes a few meta features, distinguished by their `rgh-` name prefix. They can't be disabled as they only run on this repository or are deemed innocuous easter eggs. Specifically, there are two features that stand out:
 
 ## [`rgh-feature-descriptions`](https://github.com/refined-github/refined-github/blob/main/source/features/rgh-feature-descriptions.tsx)
 
