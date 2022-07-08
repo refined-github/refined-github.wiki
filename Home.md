@@ -1,5 +1,1 @@
-## Extra tweaks
-
-Collection of extra tweaks not included in the extension:
-
-- Yours?
+WIP https://github.com/refined-github/refined-github/issues/4485
