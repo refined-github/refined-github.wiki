@@ -10,6 +10,8 @@ Shows feature descriptions and screenshots (if any) next to the source files, as
 
 Linkifies feature names in `backticks` to their source files.
 
+This feature works in many places such as comments and issue/pull request titles.
+
 Use of backticks is welcomed but not obligated when mentioning a certain feature.
 
 <img width="916" alt="Screen Shot 2022-07-08 at 16 38 30" src="https://user-images.githubusercontent.com/44045911/177952988-4351983b-c110-494d-8c49-3af34af09ffb.png">
