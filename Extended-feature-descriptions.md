@@ -1,4 +1,4 @@
-# `new-repo-disable-projects-and-wikis`
+### `new-repo-disable-projects-and-wikis`
 
 Projects and wikis are used by a minority of users so Refined GitHub defaults to disabling them when creating a new repo. This can be avoided by unticking the checkbox before creating a new repo.
 
