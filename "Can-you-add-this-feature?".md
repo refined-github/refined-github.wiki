@@ -1,3 +1,5 @@
+Maybe, as long as it follows these points:
+
 ## 1. It doesn't already exist as a [userscript](https://github.com/Mottie/GitHub-userscripts) or extension.
 
 Use it, support it, extend it. Not everything needs to be part of Refined GitHub.
