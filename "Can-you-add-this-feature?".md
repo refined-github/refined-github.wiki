@@ -36,4 +36,4 @@ API calls are fine but not too many and not too often. If a feature requires a q
 
 ### Extras
 
-- [It doesn’t hide notifications](https://github.com/refined-github/refined-github/issues/5358)
+- [It doesn’t hide notifications](https://github.com/refined-github/refined-github/issues/5358#issuecomment-1206004516)
