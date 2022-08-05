@@ -12,13 +12,13 @@ Use it, support it, extend it. Not everything needs to be part of Refined GitHub
 
 ## 3. It doesn't require options.
 
-Anything that requires configuration most likely does not belong to Refined GitHub. It’s just extra complexity and we already have 130+ features to attend to.
+Anything that requires configuration most likely does not belong to Refined GitHub. It’s just extra complexity and we already have 200+ features to attend to.
 
 Imagine you want a feature to be "per branch", someone else wants it "per organization", etc. The options’ UI would just balloon because of different needs.
 
 ## 4. It doesn't require a lot of view/UI, code and effort to maintain.
 
-Refined GitHub is about small refinements and small features. If a feature requires a considerable amount of UI controls or especially its own page/URL, we can't add it, it would take too much effort.
+Refined GitHub is about small refinements and small features. If a feature requires a considerable amount of UI controls or especially its own page/URL, it would risk becoming unmaintained one GitHub breaks it. 
 
 ## 5. It doesn't require an external server.
 
