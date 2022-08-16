@@ -1,11 +1,14 @@
 <!-- Sorted by popularity/importance -->
 
-## Browser extensions
+## Lists
 
 - [Awesome browser extensions for GitHub](https://github.com/stefanbuck/awesome-browser-extensions-for-github) - Awesome list
+- [Mottie's Userscripts](https://github.com/Mottie/GitHub-userscripts) - Countless features to improve GitHub granularly
+
+## Browser extensions
+
 - [OctoLinker](https://github.com/OctoLinker/OctoLinker) - Navigate across files and packages
 - [Notifier for GitHub](https://github.com/sindresorhus/notifier-for-github-chrome) - Shows your notification unread count
-- [Mottie's Userscripts](https://github.com/Mottie/GitHub-userscripts) - Countless features to improve GitHub granularly
 - [Contributors on GitHub](https://github.com/hzoo/contributors-on-github) - Shows stats about contributors
 - [Hide Files on GitHub](https://github.com/sindresorhus/hide-files-on-github) - Hides dotfiles from the file browser
 - [GitHub Issue Link Status](https://github.com/fregante/github-issue-link-status) - Colorize issue and PR links to see their status (open, closed, merged)
@@ -15,5 +18,7 @@
 - [PR Monitor](https://github.com/fwouts/prmonitor) - Notifies you about incoming and outgoing PRs
 
 ## Further adjustments
+
+<!-- Commonly-requested features that have been rejected -->
 
 - [Hiding notifications and comments by specific users](https://github.com/refined-github/refined-github/issues/2672#issuecomment-1208916485)
