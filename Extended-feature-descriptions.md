@@ -4,3 +4,11 @@ Projects and wikis are used by a minority of users so Refined GitHub defaults to
 
 > <img width="631" src="https://user-images.githubusercontent.com/1402241/177040449-73fde2a5-98e2-4583-8f32-905d1c4bfd20.png">
 
+### `clear-pr-merge-commit-message`
+
+On PRs, when squashing, the commit description is filled with every commit's title.
+
+If you squash, probably aren't interested in every commit's title and should therefore be dropped. If they're useful, maybe you should merge or rebase instead.
+
+> **Note**
+> This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Follow [issue #5155](https://github.com/refined-github/refined-github/issues/5155#issuecomment-1225178405) for updates.
