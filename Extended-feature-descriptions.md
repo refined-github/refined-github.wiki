@@ -11,4 +11,4 @@ On PRs, when squashing, the commit description is filled with every commit's tit
 If you squash, probably aren't interested in every commit's title and should therefore be dropped. If they're useful, maybe you should merge or rebase instead.
 
 > **Note**
-> This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Follow [issue #5155](https://github.com/refined-github/refined-github/issues/5155#issuecomment-1225178405) for updates.
+> This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Please disable the feature if that's not what you want.
