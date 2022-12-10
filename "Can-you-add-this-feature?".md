@@ -35,3 +35,5 @@ API calls are fine but not too many and not too often. If a feature requires a q
 ### Extras
 
 - [It doesn’t hide notifications](https://github.com/refined-github/refined-github/issues/5358#issuecomment-1206004516)
+
+![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
