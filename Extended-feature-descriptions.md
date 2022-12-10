@@ -12,3 +12,5 @@ If you squash, probably aren't interested in every commit's title and should the
 
 > **Note**
 > This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Please disable the feature if that's not what you want.
+
+![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
