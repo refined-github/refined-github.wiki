@@ -13,7 +13,6 @@ Here is a list of reverts that might be useful:
 - Avatar left to the commit form: [`clean-commit-form`](https://github.com/refined-github/refined-github/pull/5350#issuecomment-1033719565)
 - Watch and fork count in the repository header: [`hide-watch-and-fork-count`](https://github.com/refined-github/refined-github/issues/5406#issuecomment-1037658049)
 - "New" button on dashboard: [`clean-dashboard`](https://github.com/refined-github/refined-github/issues/5137#issuecomment-984060503)
-- Centered repository header: [`align-repository-header`](https://github.com/refined-github/refined-github/issues/3785#issuecomment-739625313)
 
 <details>
 <summary>Draft pull request icon (<code>emphasize-draft-pr-label</code>)</summary>
