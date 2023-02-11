@@ -6,9 +6,7 @@ Example: to restore commits, forks and new followers on dashboard, disable `hide
 
 ## Global styles
 
-Styles imported in [`refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts) are applied globally. Use the **Custom CSS** field in extension options page to undo them.
-
-Here is a list of reverts that might be useful:
+Styles imported in [`refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts) are applied globally. Use the **Custom CSS** field in extension options page to undo them. Some examples:
 
 - Avatar left to the commit form: [`clean-commit-form`](https://github.com/refined-github/refined-github/pull/5350#issuecomment-1033719565)
 - "New" button on dashboard: [`clean-dashboard`](https://github.com/refined-github/refined-github/issues/5137#issuecomment-984060503)
