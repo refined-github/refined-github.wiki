@@ -2,7 +2,7 @@
 
 Styles imported in individual features are associated. Disabling a feature would prevent its styles from applying.
 
-Example: to restore commits, forks and new followers on dashboard, disable [`hide-noisy-newsfeed-events`](https://github.com/refined-github/refined-github/blob/main/source/features/hide-noisy-newsfeed-events.tsx).
+Example: to restore commits, forks and new followers on dashboard, disable `hide-newsfeed-noise`
 
 ## Global styles
 
