@@ -1,1 +1,1 @@
-Welcome to Refined Github wiki!
+Welcome to Refined GitHub wiki!
