@@ -11,3 +11,16 @@ You can customize the base color used by these features via the `--rgh-heat-colo
 ```
 
 Rest of the colors will be inferred automatically.
+
+## [`tab-size`](https://github.com/refined-github/refined-github/blob/main/source/features/tab-size.css)
+
+Refined GitHub respects your [tab size preference](https://github.com/settings/appearance#tab-size-heading) where applicable, and sets a sensible tab size of 4 otherwise.
+
+You can customize this via the the `--tab-size` CSS variable:
+
+```css
+:root,
+.comment-body .tab-size[data-tab-size='8'] {
+	--tab-size: <your-choice-of-tab-size>;
+}
+```
