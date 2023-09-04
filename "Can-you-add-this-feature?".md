@@ -20,7 +20,7 @@ Refined GitHub is about small refinements and small features. If a feature requi
 
 ## 5. It doesn't require an external server.
 
-Most of us are privacy conscious and don't want to add 3rd party servers in the mix, with all of that entails, especially maintenance, privacy and security.
+We are privacy conscious and don't want to add 3rd party servers in the mix, with all of that entails. We don't even collect stats.
 
 The extension’s permissions will only include GitHub's own servers.
 
@@ -30,10 +30,4 @@ API calls are fine but not too many and not too often. If a feature requires a q
 
 ## 7. It doesn't enhance "Projects"
 
-[Projects](https://github.com/features/issues) are too big of a feature and everyone wants to make a Jira out of it. None of the maintainers use Projects, so it’s best to suggest it to ZenHub or alternatives.
-
-### Extras
-
-- [It doesn’t hide notifications](https://github.com/refined-github/refined-github/issues/5358#issuecomment-1206004516)
-
-![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
+[Projects](https://github.com/features/issues) are too big of a feature and everyone wants to make a Jira out of it. None of the maintainers use Projects, so it’s best to suggest it to GitHub or projects-related extensions like ZenHub.
