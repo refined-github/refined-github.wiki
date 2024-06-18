@@ -16,3 +16,4 @@ The token is stored locally in the extension storage and synced with your browse
 
 Fine-grained tokens are not supported, [see why](https://github.com/refined-github/refined-github/issues/6092#issuecomment-1732286938)
 
+If your organization blocks personal access tokens, you can use the [GitHub CLI](https://cli.github.com/) to generate a token with `gh auth token` and request access to the org when generating it.
