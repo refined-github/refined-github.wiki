@@ -39,3 +39,13 @@ Refined GitHub's `prevent-link-loss` feature will prompt you to fix this link an
 ![demo gif](https://user-images.githubusercontent.com/1402241/82131169-93fd5180-97d2-11ea-9695-97051c55091f.gif)
 
 ![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
+
+## `closing-remarks`
+
+The feature asks GitHub what tags the **merge commit** appears in and it will show the first one in the list. Number-less tags and "nightly" tags are excluded.
+
+There are a number of limitations we face:
+
+- Tags are sorted alphabetically, the first one is picked. If you tag your repo consistently this is not an issue
+- The sorting cannot be changed, we just [fetch it from GitHub](https://github.com/refined-github/refined-github/issues/7208#issuecomment-1923390182)
+- The exact merge commit needs to appear under the tag, rebased commits are ignored
