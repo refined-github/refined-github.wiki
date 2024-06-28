@@ -4,7 +4,7 @@ Suggestions and pull requests are highly encouraged! Have a look at the [open is
 
 - You will need to be familiar with [npm](https://docs.npmjs.com/getting-started/) and TypeScript to build this extension.
 - The extension can be loaded into Chrome or Firefox manually ([See notes below](#loading-into-the-browser))
-- [JSX](https://reactjs.org/docs/introducing-jsx.html) is used to create DOM elements.
+- [JSX](https://react.dev/learn/writing-markup-with-jsx) is used to create DOM elements.
 - All the [latest DOM APIs](https://github.com/WebReflection/dom4#features) and JavaScript features are available because the extension only has to work in the latest Chrome and Firefox. 🎉
 - Each JavaScript feature lives in its own file under [`source/features`](https://github.com/refined-github/refined-github/tree/main/source/features) and it's imported in [`source/refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts).
 - See what a feature [looks like](https://github.com/refined-github/refined-github/blob/main/source/features/user-profile-follower-badge.tsx).
