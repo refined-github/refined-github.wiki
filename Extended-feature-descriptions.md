@@ -2,6 +2,8 @@
 
 Projects and wikis are used by a minority of users so Refined GitHub defaults to disabling them when creating a new repo. This can be avoided by unticking the checkbox before creating a new repo.
 
+> <img width="631" src="https://user-images.githubusercontent.com/1402241/177040449-73fde2a5-98e2-4583-8f32-905d1c4bfd20.png">
+
 ## `clear-pr-merge-commit-message`
 
 On PRs, when squashing, the commit description is filled with every commit's title.
@@ -10,7 +12,6 @@ If you squash, probably aren't interested in every commit's title and should the
 
 > **Note**
 > This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Please disable the feature if that's not what you want.
-
 
 ## `prevent-link-loss`
 
@@ -36,8 +37,6 @@ Refined GitHub's `prevent-link-loss` feature will prompt you to fix this link an
 
 ![demo gif](https://user-images.githubusercontent.com/1402241/82131169-93fd5180-97d2-11ea-9695-97051c55091f.gif)
 
-![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
-
 ## `closing-remarks`
 
 The feature asks GitHub what tags the **merge commit** appears in and it will show the first one in the list. Number-less tags and "nightly" tags are excluded.
@@ -48,4 +47,4 @@ There are a number of limitations we face:
 - The sorting cannot be changed, we just [fetch it from GitHub](https://github.com/refined-github/refined-github/issues/7208#issuecomment-1923390182)
 - The exact merge commit needs to appear under the tag, rebased commits are ignored
 
-> <img width="631" src="https://user-images.githubusercontent.com/1402241/177040449-73fde2a5-98e2-4583-8f32-905d1c4bfd20.png">
+![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
