@@ -1,3 +1,5 @@
+_This page is only useful to collaborator and administrators of Refined GitHub._
+
 ## Creating releases
 
 Releases are done semi-automatically through GitHub Actions. See the full workflow: [release.yml](.github/workflows/release.yml)
