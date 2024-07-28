@@ -1,4 +1,4 @@
-Suggestions and pull requests are highly encouraged! Have a look at the [open issues](https://github.com/refined-github/refined-github/issues?q=is:issue+is%253Aopen+label%253A%2522help+wanted%2522+sort%253Areactions-+1-desc), especially [the easy ones](https://github.com/refined-github/refined-github/issues?q=is:issue+is%253Aopen+label%253A%2522small%2522+sort%253Areactions-+1-desc).
+If you're willing to contribute a new feature, make sure that the feature has already been requested and accepted with the [help wanted](https://github.com/refined-github/refined-github/issues?q=is:issue+is%253Aopen+label%253A%2522help+wanted%2522+sort%253Areactions-+1-desc) label. You can take a look at the [small](https://github.com/refined-github/refined-github/issues?q=is:issue+is%253Aopen+label%253A%2522small%2522+sort%253Areactions-+1-desc) issues to get started.
 
 ## Notions
 
