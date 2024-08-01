@@ -4,7 +4,7 @@ Refined GitHub includes a few meta features, distinguished by their `rgh-` name 
 
 It shows feature descriptions and screenshots (if any) next to the source files, as well as links to related conversations.
 
-> <img width="600" alt="Screen Shot 2022-07-08 at 16 25 49" src="https://user-images.githubusercontent.com/44045911/177951686-523a1814-7775-423a-9f59-dbf904d49439.png">
+> <img width="847" alt="Screenshot 2024-08-01 at 9 47 15 AM" src="https://github.com/user-attachments/assets/971fbcca-c89e-47e1-a99e-e5d6f27c3e3a">
 
 ## [`rgh-linkify-features`](https://github.com/refined-github/refined-github/blob/main/source/features/rgh-linkify-features.tsx)
 
