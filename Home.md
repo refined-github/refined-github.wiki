@@ -10,7 +10,7 @@ If something is broken:
 
 1. Check for any messages in the [web console](https://documentation.concretecms.org/tutorials/how-open-browser-console-view-errors)
 2. Ensure that this is caused by Refined GitHub by disabling the extension
-3. Use the "Identify feature" in the options page
+3. Use the "Identify feature" in the <a name="options-page-link">options page</a>
 
 ## 🤝 Contributing
 
