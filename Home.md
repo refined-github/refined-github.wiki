@@ -1,3 +1,5 @@
+# Welcome to Refined GitHub! ✨
+
 ## 🔔 Updates
 
 You can follow this repository to know what each new release includes. 
