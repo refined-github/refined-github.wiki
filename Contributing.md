@@ -6,8 +6,6 @@ If you're willing to contribute a new feature, make sure that the feature has al
 - Each JavaScript feature lives in its own file under [`source/features`](https://github.com/refined-github/refined-github/tree/main/source/features) and it's imported in [`source/refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts).
 - See what a feature [looks like](https://github.com/refined-github/refined-github/blob/main/source/features/user-profile-follower-badge.tsx).
 
-This page contains some information regarding adding new features.
-
 ## Commands
 
 - `npm run watch` starts the build + watch
