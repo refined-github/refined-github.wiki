@@ -2,34 +2,31 @@ If you're willing to contribute a new feature, make sure that the feature has al
 
 ## Notions
 
-- You will need to be familiar with [npm](https://docs.npmjs.com/getting-started/) and TypeScript to build this extension.
-- The extension can be loaded into Chrome or Firefox manually ([See notes below](#loading-into-the-browser))
-- [JSX](https://react.dev/learn/writing-markup-with-jsx) is used to create DOM elements.
-- All the [latest DOM APIs](https://github.com/WebReflection/dom4#features) and JavaScript features are available because the extension only has to work in the latest Chrome and Firefox. 🎉
+- JSX](https://react.dev/learn/writing-markup-with-jsx is used to create DOM elements ([not React](https://github.com/vadimdemedes/dom-chef))
 - Each JavaScript feature lives in its own file under [`source/features`](https://github.com/refined-github/refined-github/tree/main/source/features) and it's imported in [`source/refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts).
 - See what a feature [looks like](https://github.com/refined-github/refined-github/blob/main/source/features/user-profile-follower-badge.tsx).
-- Follow [the styleguide](https://github.com/refined-github/refined-github/blob/main/readme.md?plain=1#L113) that appears in the Readme's source to write readable descriptions.
-- Refined GitHub tries to integrate as best as possible, so [GitHub's own styleguide](https://primer.style/css) might come in useful.
 
 This page contains some information regarding adding new features.
+
+## Commands
+
+- `npm run watch` starts the build + watch
+- `npm run fix` attempts to fix all formatting, linting, snapshots at once
+- `npm run new -- your-feature-name` will create a new feature file so you can jump right in
+
+The extension is output into the `distribution` folder. See below how you can [load the extension into the browser.](#loading-into-the-browser)
 
 ## Can you add this feature?
 
 See the dedicated page: https://github.com/refined-github/refined-github/wiki/%22Can-you-add-this-feature%3F%22
+
+PRs for new features that were not discussed/accepted first are very likely to be closed on sight, please open an issue first.
 
 ## Feature name guidelines
 
 - feature names should 2-4 words long so that we can mention them in commit (impossible to mention or remember 7-word-long features like `highlight-deleted-and-added-files-in-diffs`)
 - feature names should not be super specific because feature evolve over time: https://ntietz.com/blog/name-your-projects-cutesy-things/
 - avoid renaming features because every rename breaks the search on the repo
-
-## Create a new feature
-
-You can start with a new feature by running:
-
-```sh
-npm run new -- your-feature-name
-```
 
 ## `features.add`
 
@@ -53,6 +50,8 @@ void features.add(import.meta.url, {
 ```
 
 Here's an example using all of the possible `feature.add` options:
+
+<details>
 
 ```tsx
 import React from 'dom-chef';
@@ -105,23 +104,7 @@ void features.add(import.meta.url, {
 });
 ```
 
-## Workflow
-
-First clone:
-
-```sh
-git clone https://github.com/refined-github/refined-github
-cd refined-github
-npm install
-```
-
-When working on the extension or checking out branches, use this to have it constantly build your changes:
-
-```sh
-npm run watch # Listen to file changes and automatically rebuild
-```
-
-Then load or reload it into the browser to see the changes.
+</details>
 
 ## Loading into the browser
 
