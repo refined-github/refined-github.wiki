@@ -2,7 +2,7 @@ If you're willing to contribute a new feature, make sure that the feature has al
 
 ## Notions
 
-- JSX](https://react.dev/learn/writing-markup-with-jsx is used to create DOM elements ([not React](https://github.com/vadimdemedes/dom-chef))
+- JSX is used to create DOM elements ([not React](https://github.com/vadimdemedes/dom-chef))
 - Each JavaScript feature lives in its own file under [`source/features`](https://github.com/refined-github/refined-github/tree/main/source/features) and it's imported in [`source/refined-github.ts`](https://github.com/refined-github/refined-github/blob/main/source/refined-github.ts).
 - See what a feature [looks like](https://github.com/refined-github/refined-github/blob/main/source/features/user-profile-follower-badge.tsx).
 
