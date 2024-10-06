@@ -115,7 +115,7 @@ Node.prototype.dispatchEvent = function (...a) {
 
 ### Feature name
 
-- feature names should 2-4 words long so that we can mention them in commit (impossible to mention or remember 7-word-long features like `highlight-deleted-and-added-files-in-diffs`)
+- feature names should be 2-4 words long so that we can mention them in commit (impossible to mention or remember 7-word-long features like `highlight-deleted-and-added-files-in-diffs`)
 - feature names should not be super specific because feature evolve over time: https://ntietz.com/blog/name-your-projects-cutesy-things/
 - avoid renaming features because every rename breaks the search on the repo
 
