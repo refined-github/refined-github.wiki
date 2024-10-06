@@ -1,4 +1,4 @@
-# Welcome to Refined GitHub! ✨
+<div align="center"><img src="https://raw.githubusercontent.com/sindresorhus/refined-github/master/media/icon.svg" width="128"> </div>
 
 ## 🔔 Updates
 
