@@ -6,9 +6,11 @@ After clicking "Merge", this feature will attempt automatically deleting the hea
 - The branch name matches one of the exceptions (e.g. `prod`, `develop`, see the full list in the feature source)
 - There are open PRs pointing to said branch
 
-To avoid automatic branch deletion, enable branch protection on branches you want to keep.
+> [!TIP]
+> You should [protect branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) that aren't meant to ever be deleted. Murphy's Law.
 
-If you don't like this feature, disable it.
+> [!IMPORTANT]
+> If you don't like this feature, disable it. Do not open requests or PRs to add or customize the list of exceptions.
 
 ## `clear-pr-merge-commit-message`
 
@@ -16,7 +18,7 @@ On PRs, when squashing, the commit description is filled with every commit's tit
 
 If you squash, probably aren't interested in every commit's title and should therefore be dropped. If they're useful, maybe you should merge or rebase instead.
 
-> **Note**
+> [!NOTE]
 > This feature overrides any [related GitHub settings](https://github.blog/changelog/2022-08-23-new-options-for-controlling-the-default-commit-message-when-merging-a-pull-request/). Please disable the feature if that's not what you want.
 
 ## `closing-remarks`
