@@ -1,6 +1,6 @@
 Installing extensions in your browser is inherently insecure, you're trusting the authors of the extension with your data.
 
-If you don't trust Refined GitHub authors, you can review the code, [build the extension](https://github.com/refined-github/refined-github/blob/main/contributing.md) manually and run it locally.
+If you don't trust Refined GitHub authors, you can review the code, [build the extension](https://github.com/refined-github/refined-github/wiki/Contributing) manually and run it locally.
 
 The extension has access only to GitHub.com and any additional GitHub Enterprise instances you explicitly grant access to.
 
