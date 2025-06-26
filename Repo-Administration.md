@@ -2,7 +2,7 @@ _This page is only useful to collaborator and administrators of Refined GitHub._
 
 ## Creating releases
 
-Releases are done semi-automatically through GitHub Actions. See the full workflow: [release.yml](.github/workflows/release.yml)
+Releases are done semi-automatically through GitHub Actions. See the full workflow: [release.yml](https://github.com/refined-github/refined-github/blob/main/.github/workflows/release.yml)
 
 On the first of every month, it attempts to create a release if there are any unreleased commits on the `main` branch.
 
