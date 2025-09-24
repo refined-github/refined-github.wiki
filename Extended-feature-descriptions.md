@@ -83,7 +83,7 @@ export default {
         );
       }
 
-      return new Response("Not Found", { status: 404 });
+      return new Response("Bad Request", { status: 400 });
     }
 
     const { user, repo, path } = result.pathname.groups;
