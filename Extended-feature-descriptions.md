@@ -61,4 +61,16 @@ Refined GitHub's `prevent-link-loss` feature will prompt you to fix this link an
 
 ![demo gif](https://user-images.githubusercontent.com/1402241/82131169-93fd5180-97d2-11ea-9695-97051c55091f.gif)
 
+## `html-preview-link`
+
+This feature uses `refined-github-html-preview.kidonng.workers.dev`, a service hosted on Cloudflare Workers provided by us without warranty.
+
+<details>
+<summary>Source Code</summary>
+
+```js
+// TBD
+```
+</details>
+
 ![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
