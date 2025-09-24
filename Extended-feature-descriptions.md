@@ -69,7 +69,54 @@ This feature uses `refined-github-html-preview.kidonng.workers.dev`, a service h
 <summary>Source Code</summary>
 
 ```js
-// TBD
+const pattern = new URLPattern({ pathname: "/:user/:repo/raw/:path(.+)" });
+
+export default {
+  async fetch({ url }) {
+    const result = pattern.exec(url);
+
+    if (!result) {
+      const { pathname } = new URL(url);
+      if (pathname === "/") {
+        return Response.redirect(
+          "https://github.com/refined-github/refined-github/wiki/Extended-feature-descriptions#html-preview-link",
+        );
+      }
+
+      return new Response("Not Found", { status: 404 });
+    }
+
+    const { user, repo, path } = result.pathname.groups;
+    const response = await fetch(
+      `https://raw.githubusercontent.com/${user}/${repo}/${path}`,
+    );
+    const headers = new Headers(response.headers);
+
+    // Set correct content type
+    // Original: text/plain; charset=utf-8
+    if (url.endsWith(".htm") || url.endsWith(".html")) {
+      headers.set("content-type", "text/html; charset=utf-8");
+    } else if (url.endsWith(".css")) {
+      headers.set("content-type", "text/css; charset=utf-8");
+    } else if (url.endsWith(".js")) {
+      headers.set("content-type", "application/javascript; charset=utf-8");
+    }
+
+    // Disable CSP
+    // Original: default-src 'none'; style-src 'unsafe-inline'; sandbox
+    headers.delete("content-security-policy");
+
+    // Disable crawling
+    // https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag#xrobotstag
+    headers.set("x-robots-tag", "none");
+
+    return new Response(response.body, {
+      headers,
+      status: response.status,
+      statusText: response.statusText,
+    });
+  },
+};
 ```
 </details>
 
