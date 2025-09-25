@@ -72,7 +72,8 @@ This feature uses `refined-github-html-preview.kidonng.workers.dev`, a service h
 const pattern = new URLPattern({ pathname: "/:user/:repo/raw/:path(.+)" });
 
 export default {
-  async fetch({ url }) {
+  async fetch(request) {
+    const { url } = request;
     const result = pattern.exec(url);
 
     if (!result) {
@@ -89,6 +90,7 @@ export default {
     const { user, repo, path } = result.pathname.groups;
     const response = await fetch(
       `https://raw.githubusercontent.com/${user}/${repo}/${path}`,
+      request,
     );
     const headers = new Headers(response.headers);
 
