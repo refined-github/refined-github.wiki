@@ -10,7 +10,7 @@ Use it, support it, extend it. Not everything needs to be part of Refined GitHub
 
 ## 3. It doesn't require options.
 
-Anything that requires configuration most likely does not belong to Refined GitHub. It’s just extra complexity and we already have 200+ features to attend to.
+The extension does not have any per-feature options. It’s just extra complexity and we already have 200+ features to attend to.
 
 Imagine you want a feature to be "per branch", someone else wants it "per organization", etc. The options’ UI would just balloon because of different needs.
 
