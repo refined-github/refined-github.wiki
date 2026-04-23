@@ -30,4 +30,4 @@ API calls are fine but not too many and not too often. If a feature requires a q
 
 ## 7. It doesn't enhance "Projects"
 
-[Projects](https://github.com/features/issues) are too big of a feature and everyone wants to make a Jira out of it. None of the maintainers use Projects, so it’s best to suggest it to GitHub or projects-related extensions like ZenHub.
+[Projects](https://github.com/features/issues) are too big of a feature and everyone wants to make a Jira out of it. None of the maintainers use Projects, so it’s best to suggest it to GitHub or create a standalone extension.
