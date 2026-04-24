@@ -31,3 +31,7 @@ API calls are fine but not too many and not too often. If a feature requires a q
 ## 7. It doesn't enhance "Projects"
 
 [Projects](https://github.com/features/issues) are too big of a feature and everyone wants to make a Jira out of it. None of the maintainers use Projects, so it’s best to suggest it to GitHub or create a standalone extension.
+
+## 8. It doesn't hide user content
+
+It would be too easy to forget that the extension is hiding certain content if it were to hide it by default, causing frustration. It's ok to _dim_ content or to add buttons/filters to temporarily hide it though.
