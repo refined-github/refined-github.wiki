@@ -1,10 +1,10 @@
 Can we add a feature to Refined GitHub? Maybe, as long as it follows these points:
 
-## 1️⃣ Prefer existing solutions
+## Prefer existing solutions
 
 If an extension or userscript already exists: use it, support it, extend it. Not everything needs to be part of Refined GitHub.
 
-## 2️⃣Only enabled by default
+## Only enabled by default
 
 "Disabled by default" means most people don't need it, so it doesn't belong to Refined GitHub. In that case, it's best to keep it as a standalone userscript or extension.
 
