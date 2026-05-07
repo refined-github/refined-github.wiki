@@ -1,7 +1,5 @@
 Can we add a feature to Refined GitHub? Maybe, as long as it follows these points:
 
-Can we add a feature to Refined GitHub? Maybe, as long as it follows these points:
-
 ## Prefer existing solutions
 
 If an extension or userscript already exists: use it, support it, extend it. Not everything needs to be part of Refined GitHub.
