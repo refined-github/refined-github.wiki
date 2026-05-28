@@ -11,7 +11,7 @@ The extension is output into the `distribution` folder. See below how you can [l
 
 ## Can you add this feature?
 
-See the dedicated page: https://github.com/refined-github/refined-github/wiki/%22Can-you-add-this-feature%3F%22
+See the dedicated page: [Can you add this feature?](https://github.com/refined-github/refined-github/wiki/%22Can-you-add-this-feature%3F%22)
 
 If you're willing to contribute a new feature, make sure that the feature has already been requested and accepted with the [help wanted](https://github.com/refined-github/refined-github/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22+sort%3Arelevance-desc) label. You can take a look at the [small](https://github.com/refined-github/refined-github/issues?q=is%3Aissue+is%3Aopen+label%3Asmall+sort%3Areactions-%2B1-desc) issues to get started.
 
