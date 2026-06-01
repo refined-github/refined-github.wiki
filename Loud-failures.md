@@ -2,7 +2,7 @@ Since the extension relies on GitHub's DOM structure, CSS variables, and UI conv
 
 Note that "loud" generally means showing errors in the console, not causing disturbance to the user.
 
-Since CSS variables cannot cause console errors, we default them to `fuchsia` or `cyan` so that when they go missing,  people will notice and report the issue. This is _visible_ but generally not obstructive.
+Since CSS variables cannot cause console errors, we default them to `fuchsia` or `cyan` so that when they go missing,  people will notice and report the issue ([example](https://github.com/refined-github/refined-github/issues/7857)). This is _visible_ but generally not obstructive.
 
 The [select-dom](https://github.com/fregante/select-dom#select-dom--) library is used instead of `querySelector` to throw specific errors in cases when the selector finds no element.
 
