@@ -23,7 +23,7 @@ If you squash, probably aren't interested in every commit's title and should the
 
 ## `closing-remarks`
 
-The feature asks GitHub what tags the **merge commit** appears in and it will show the first one in the list. Only version-like tags are considered, pre-releases and nightlies are not.
+The feature asks GitHub what tags the **merge commit** appears in and it will show the first one in the list. Non-nightly, version-like tags are preferred when looking for tags.
 
 There are a number of limitations we face:
 
