@@ -54,3 +54,5 @@ You can customize the style/colors of matched types with some CSS, for example:
 [rgh-conventional-commits="chore"]:before {content: '♻️ '}
 [rgh-conventional-commits="revert"]:before {content: '🗑 '}
 ```
+
+![filler to allow extra scroll](https://user-images.githubusercontent.com/1402241/206868763-12b295d3-9f28-45ec-aad3-86b755fc1839.png)
